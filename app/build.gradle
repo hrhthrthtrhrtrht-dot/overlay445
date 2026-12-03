@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.snow.overlay'
+    compileSdk 34
+    defaultConfig { applicationId 'com.snow.overlay'; minSdk 24; targetSdk 33; versionCode 1; versionName '1.0' }
+}
