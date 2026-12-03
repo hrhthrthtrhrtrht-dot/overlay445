@@ -16,7 +16,7 @@ public class MainActivity extends Activity {
             return;
         }
         AppOpsManager ops = (AppOpsManager) getSystemService(APP_OPS_SERVICE);
-        if (ops.checkOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, Process.myUid(), getPackageName()) != AppOpsManager.MODE_ALLOWED) {
+        if (ops.checkOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, android.os.Process.myUid(), getPackageName()) != AppOpsManager.MODE_ALLOWED) {
             Toast.makeText(this, "Дозволь доступ до статистики використання", Toast.LENGTH_LONG).show();
             startActivity(new Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS));
             return;
